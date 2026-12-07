@@ -1,17 +1,23 @@
 # 💫 About Me:
 
-**ADAS Software Engineering · Autonomous Driving · Computer Vision · Data Science**
+**Data Science · AI & Machine Learning · Software Engineering · Computer Vision**
 
-I focus on camera perception, ML-based detection and tracking, sensor-data analysis, and software validation. My background combines Python and C++ development with data science, embedded software and machine learning.
+I am a software engineer with a data science background and an interest in building practical, reliable data and AI systems. My work spans machine learning, computer vision, data analytics, cloud-based applications and automotive software, with ADAS and autonomous driving as an area of specialization.
 
-### 🚗 Autonomous Driving & ADAS toolkit
+- 🛠️ **What I work on:** End-to-end data and AI solutions, from data preparation and model evaluation to APIs, dashboards and deployment workflows.
+- 🤝 **What I enjoy building:** Applied ML, computer vision and multimodal AI, including automotive perception, trajectory prediction and retrieval-augmented generation (RAG).
+- 🌱 **What I'm learning:** Reliable ML deployment, MLOps, cloud architecture, simulation and validation for intelligent systems.
+- 💬 **Ask me about:** Python, C++, SQL, EDA, feature engineering, model evaluation, PyTorch, OpenCV, FastAPI and data visualization.
 
-- **Perception & ML:** Python, C++, OpenCV, PyTorch, TensorFlow, CNNs, Transformers, object detection, camera calibration, image processing and tracking.
-- **State estimation & data:** Kalman filtering, sensor fusion fundamentals, camera/radar/CAN signal synchronization, trajectory prediction, NumPy, pandas and SQL.
-- **Embedded & validation:** ROS 2, CAN communication, ONNX, TensorRT, CUDA, Linux, Git, Docker, simulation, SIL, unit/regression testing and ISO 26262 fundamentals.
-- **Portfolio spotlight:** [DriveFusion](https://github.com/YatinKande/drivefusion-trajectory-prediction) — a vehicle trajectory forecasting and Kalman-filtering portfolio starter with executed synthetic benchmarks and an NGSIM ingestion adapter.
+## 🚀 Selected Projects
 
-🛠️ I’m currently working on: Building end to end data and AI solutions, from data cleaning and analytics dashboards to ML models and a multi modal RAG assistant using FastAPI and FAISS.<br><br>🤝 I’m looking to collaborate on: Data science and analytics projects, machine learning pipelines, computer vision work like YOLO based detection, and product style tools that connect APIs, data, and clean UI.<br><br>🙌 I’m looking for help with: Improving model evaluation and monitoring, making ML pipelines more reliable in production, and designing scalable data workflows on AWS.<br><br>🌱 I’m currently learning: Stronger MLOps practices, better experimentation and tracking, and deeper cloud deployment patterns for data and AI systems.<br><br>💬 Ask me about: EDA and feature engineering, SQL and data validation, dashboards with Plotly Dash, supervised learning and metrics like precision recall F1 and ROC AUC, and computer vision with PyTorch OpenCV and YOLO.<br><br>⚡ Fun fact: I enjoy turning complex ideas into working demos, like a serverless dataset recommender chatbot and a visual speech recognition model that learns from thousands of video frames.
+| Project | Focus |
+| --- | --- |
+| [DriveFusion](https://github.com/YatinKande/drivefusion-trajectory-prediction) | Vehicle trajectory forecasting and Kalman state estimation portfolio starter, with executed synthetic benchmarks and an NGSIM ingestion adapter. |
+| [Automotive Multimodal RAG](https://github.com/YatinKande/auto-multimodal-rag) | Retrieval-augmented Q&A over automotive documents and data using FAISS and FastAPI. |
+| [Lip-Read AI](https://github.com/YatinKande/Lip-Read-AI-using-LipNet) | Visual speech recognition using deep learning and video processing. |
+| [Dataset Concierge Bot](https://github.com/YatinKande/Dataset-Concierge-Bot) | Conversational dataset discovery and retrieval. |
+| [Smart EV Finder](https://github.com/YatinKande/smart-ev-finder) | Conversational EV charging station recommendations. |
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yatin-kande/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yatink@umich.edu)
